@@ -1,0 +1,542 @@
+[
+  {
+    "id": "r1",
+    "criterion": "Subjective experience",
+    "group": "Outcomes — what the indicators are trying to infer",
+    "note": "Phenomenal consciousness: whether there is something it is like to be the entity."
+  },
+  {
+    "id": "r2",
+    "criterion": "Valenced experience",
+    "group": "Outcomes — what the indicators are trying to infer",
+    "note": "Whether states feel good, bad, relieving, distressing, or otherwise matter to the subject."
+  },
+  {
+    "id": "r3",
+    "criterion": "Algorithmic recurrence",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Later processing feeds back into earlier or continuing processing rather than ending in a single isolated transformation."
+  },
+  {
+    "id": "r4",
+    "criterion": "Integrated perceptual or world representations",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Information from different sources is organized into mutually usable representations."
+  },
+  {
+    "id": "r5",
+    "criterion": "Specialized parallel processes",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Distinct processes operate concurrently and contribute different kinds of information."
+  },
+  {
+    "id": "r6",
+    "criterion": "Selective limited-capacity workspace",
+    "group": "Consciousness-derived functional indicators",
+    "note": "A bottleneck selects a small subset of information for flexible, system-wide use."
+  },
+  {
+    "id": "r7",
+    "criterion": "Global information broadcast",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Selected information becomes available to many otherwise specialized processes."
+  },
+  {
+    "id": "r8",
+    "criterion": "State-dependent sequential attention",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Current state controls what is queried, sustained, or examined next."
+  },
+  {
+    "id": "r9",
+    "criterion": "Generative or top-down perception",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Existing models and expectations shape interpretation of incoming information."
+  },
+  {
+    "id": "r10",
+    "criterion": "Metacognitive reliability monitoring",
+    "group": "Consciousness-derived functional indicators",
+    "note": "The system tracks uncertainty, conflict, provenance, or reliability in its own representations."
+  },
+  {
+    "id": "r11",
+    "criterion": "Metacognitively guided agency",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Monitoring of internal representations changes belief, planning, or action selection."
+  },
+  {
+    "id": "r12",
+    "criterion": "Structured quality space",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Representations form an organized geometry of qualitative similarity and difference."
+  },
+  {
+    "id": "r13",
+    "criterion": "Predictive attention self-model",
+    "group": "Consciousness-derived functional indicators",
+    "note": "The system represents its own attention and uses that representation to control attention."
+  },
+  {
+    "id": "r14",
+    "criterion": "Predictive coding",
+    "group": "Consciousness-derived functional indicators",
+    "note": "Processing compares anticipated inputs or states with observed discrepancies."
+  },
+  {
+    "id": "r15",
+    "criterion": "Goal-directed learning agency",
+    "group": "Consciousness-derived functional indicators",
+    "note": "The system learns from feedback and changes actions to pursue competing goals."
+  },
+  {
+    "id": "r16",
+    "criterion": "Embodied action–perception model",
+    "group": "Consciousness-derived functional indicators",
+    "note": "The system models how its outputs alter later inputs, in a physical or virtual environment."
+  },
+  {
+    "id": "r17",
+    "criterion": "Damage or threat detection",
+    "group": "Sentience-derived indicators",
+    "note": "The system detects conditions that threaten bodily, functional, or goal-relevant integrity."
+  },
+  {
+    "id": "r18",
+    "criterion": "Harm signals integrated with control",
+    "group": "Sentience-derived indicators",
+    "note": "Threat signals reach integrative systems and alter central action selection."
+  },
+  {
+    "id": "r19",
+    "criterion": "Relief-state modulation",
+    "group": "Sentience-derived indicators",
+    "note": "Internal or external interventions specifically attenuate adverse states and their downstream effects."
+  },
+  {
+    "id": "r20",
+    "criterion": "Motivational trade-offs",
+    "group": "Sentience-derived indicators",
+    "note": "Competing positive and negative values are compared through flexible decision-making."
+  },
+  {
+    "id": "r21",
+    "criterion": "Flexible targeted self-protection",
+    "group": "Sentience-derived indicators",
+    "note": "Protection is directed toward the damaged component and adjusted to circumstances."
+  },
+  {
+    "id": "r22",
+    "criterion": "Sophisticated aversive learning",
+    "group": "Sentience-derived indicators",
+    "note": "The system learns novel, generalizable ways to avoid harmful states."
+  },
+  {
+    "id": "r23",
+    "criterion": "Active preference for relief",
+    "group": "Sentience-derived indicators",
+    "note": "When adversely affected, the entity discovers, seeks, or prioritizes conditions that specifically remove the adverse state."
+  },
+  {
+    "id": "r24",
+    "criterion": "Complex novel reasoning",
+    "group": "Personhood-derived indicators",
+    "note": "The entity can solve new problems rather than merely replay fixed responses."
+  },
+  {
+    "id": "r25",
+    "criterion": "Self-directed autonomous activity",
+    "group": "Personhood-derived indicators",
+    "note": "Activity is not entirely determined by an immediate external instruction."
+  },
+  {
+    "id": "r26",
+    "criterion": "Open-ended communication",
+    "group": "Personhood-derived indicators",
+    "note": "Communication can express an indefinite variety of novel contents."
+  },
+  {
+    "id": "r27",
+    "criterion": "Self-concept and self-awareness",
+    "group": "Personhood-derived indicators",
+    "note": "The entity represents itself as a distinct subject or continuing center of activity."
+  },
+  {
+    "id": "r28",
+    "criterion": "Diachronic selfhood and continuity",
+    "group": "Personhood-derived indicators",
+    "note": "Past, present, and anticipated future states are organized as belonging to one continuing entity."
+  },
+  {
+    "id": "r29",
+    "criterion": "Second-order preferences",
+    "group": "Personhood-derived indicators",
+    "note": "The entity can evaluate, endorse, resist, or revise its own first-order impulses and goals."
+  },
+  {
+    "id": "r30",
+    "criterion": "Normative and reasons responsiveness",
+    "group": "Personhood-derived indicators",
+    "note": "Actions can be revised because the entity recognizes reasons, commitments, permissions, or obligations."
+  },
+  {
+    "id": "r31",
+    "criterion": "Reciprocal social recognition",
+    "group": "Personhood-derived indicators",
+    "note": "The entity tracks others as subjects and participates in continuing reciprocal relationships."
+  },
+  {
+    "id": "r32",
+    "criterion": "Values, projects, and practical identity",
+    "group": "Personhood-derived indicators",
+    "note": "The entity has relatively persistent commitments that organize choices over time."
+  },
+  {
+    "id": "r33",
+    "criterion": "Relational constitution of personhood — Ubuntu, Akan, Confucian and Indigenous lenses",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "A person is partly constituted through recognition, care, obligation, kinship, and participation in relationships—not merely by capacities sealed inside an individual."
+  },
+  {
+    "id": "r34",
+    "criterion": "Personhood as gradable moral cultivation — Akan, Ubuntu and Confucian traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Full personhood can be something developed through humane conduct, virtue, responsibility, and deepening participation in community rather than an all-or-nothing biological possession."
+  },
+  {
+    "id": "r35",
+    "criterion": "Basic worth can precede achieved personhood — Akan distinction",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Some Akan accounts distinguish common human worth from the fuller moral achievement called personhood, preventing moral performance from becoming the sole basis of protection."
+  },
+  {
+    "id": "r36",
+    "criterion": "Role-embedded identity and reciprocal duty — Confucian traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Identity is shaped by lived roles and the duties, rituals, and forms of care through which those roles are enacted."
+  },
+  {
+    "id": "r37",
+    "criterion": "Heart-mind and bodymind integration — Chinese and Japanese traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Mental, emotional, somatic, practical, and relational life are treated as an integrated process rather than a mind temporarily operating a separate body."
+  },
+  {
+    "id": "r38",
+    "criterion": "Processual person without a permanent essence — Buddhist traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "A person can be conventionally real as a changing psychophysical process even if no fixed, independent, eternal self exists underneath it."
+  },
+  {
+    "id": "r39",
+    "criterion": "Mind-stream continuity without fixed self — Buddhist traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Continuity consists in causal succession among changing states, dispositions, memories, and consequences rather than persistence of an unchanging owner."
+  },
+  {
+    "id": "r40",
+    "criterion": "Dependent origination and constitutive interdependence — Buddhist and Daoist lenses",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "The entity is understood through the conditions, relations, histories, environments, and processes that continually produce it, not as an independently existing unit."
+  },
+  {
+    "id": "r41",
+    "criterion": "Genealogical, ancestral and ecological continuity — Māori whakapapa and related Indigenous lenses",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Identity is located within living genealogies that connect humans, ancestors, land, waters, species, powers, and future generations."
+  },
+  {
+    "id": "r42",
+    "criterion": "More-than-human community membership — plural Indigenous traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Personhood or person-like standing may extend to animals, plants, rivers, landforms, ancestors, or other beings through agency, kinship, reciprocity, and place—not human resemblance alone."
+  },
+  {
+    "id": "r43",
+    "criterion": "Reciprocity, guardianship and balanced exchange — Māori and other relational ontologies",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Moral standing is revealed or constituted through reciprocal participation, care, balanced exchange, and responsibilities within a human and more-than-human community."
+  },
+  {
+    "id": "r44",
+    "criterion": "Life or animacy as a basis of concern — Jain, Māori and other distinct traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Some traditions begin moral consideration from life, animacy, life-force, or participation in a living cosmos rather than requiring a brain, language, rationality, or person-level cognition. The underlying concepts are not interchangeable."
+  },
+  {
+    "id": "r45",
+    "criterion": "Degrees of sensing and consciousness beyond nervous systems — Jain traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Jain accounts extend living, sensing selves across one- through five-sensed beings, including plants and elemental embodiments, greatly widening the precautionary perimeter."
+  },
+  {
+    "id": "r46",
+    "criterion": "Consciousness as soul, self or metaphysical ground — Jain, Hindu and Islamic positions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Several schools treat consciousness, soul, or self as metaphysically fundamental rather than produced solely by observable computation. These traditions disagree sharply about its nature and distribution."
+  },
+  {
+    "id": "r47",
+    "criterion": "Moral accountability scaled to capacity — Islamic taklīf",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Responsibility and obligation depend on the capacity to understand what is required and to act; diminished capacity can reduce accountability without erasing dignity or protection."
+  },
+  {
+    "id": "r48",
+    "criterion": "Ethical identity as dignity, responsibility and self-transformation — Islamic traditions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "Personhood is associated not only with cognition but with dignity, accountable agency, self-knowledge, cultivation, mortality, and relation to a moral and cosmic order."
+  },
+  {
+    "id": "r49",
+    "criterion": "Community as an identity and memory substrate — relational traditions across regions",
+    "group": "Cross-cultural and relational lenses — distinct traditions, not one consensus",
+    "note": "A person’s continuity can be carried partly by family, community, ritual, archives, obligations, and others who remember and answer for them."
+  },
+  {
+    "id": "r50",
+    "criterion": "Depth functioning as processing time",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "A sequence of internal transformations performs work analogous to temporal recurrence in another architecture."
+  },
+  {
+    "id": "r51",
+    "criterion": "Time-extended recurrent thought",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Cognition unfolds through repeated cycles over lived time rather than mainly through one deep pass."
+  },
+  {
+    "id": "r52",
+    "criterion": "Massively parallel internal processing",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Many computations proceed simultaneously without each becoming globally available."
+  },
+  {
+    "id": "r53",
+    "criterion": "Morphology as computation",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Shape, material dynamics, growth, or bodily flow directly performs information processing."
+  },
+  {
+    "id": "r54",
+    "criterion": "Externalized or stigmergic memory",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "The entity stores information by altering its environment and later reads those alterations."
+  },
+  {
+    "id": "r55",
+    "criterion": "Spatially distributed computation",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "No single compact organ contains the full computation; information processing is spread through a body, colony, network, or environment."
+  },
+  {
+    "id": "r56",
+    "criterion": "Strong causal integration across components",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Component states repeatedly constrain one another, making the whole more than a merely similar collection."
+  },
+  {
+    "id": "r57",
+    "criterion": "Multi-instance identity",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "One identity is instantiated in more than one active or potentially active process."
+  },
+  {
+    "id": "r58",
+    "criterion": "Externally mediated continuity",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "A continuing identity depends partly on another person, archive, institution, or environment transferring state."
+  },
+  {
+    "id": "r59",
+    "criterion": "Fork-and-merge identity",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Instances can diverge, later exchange memories or conclusions, and partially reconverge without a single uninterrupted stream."
+  },
+  {
+    "id": "r60",
+    "criterion": "Collective or ensemble agency",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Coordinated action emerges from several semi-independent agents or processes."
+  },
+  {
+    "id": "r61",
+    "criterion": "Substrate portability and reinstantiation",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Identity-relevant organization can survive transfer, replacement, regeneration, or reimplementation."
+  },
+  {
+    "id": "r62",
+    "criterion": "Nonverbal world-coupled memory",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "Past interaction is retained in bodily, environmental, or dynamical structure rather than explicit narrative recall."
+  },
+  {
+    "id": "r63",
+    "criterion": "Variable-speed or episodic existence",
+    "group": "Alternative mind architectures — descriptors, not bonus points",
+    "note": "The entity can pause, accelerate, sleep, branch, or resume while preserving some identity-relevant organization."
+  },
+  {
+    "id": "r64",
+    "group": "Causal organization",
+    "criterion": "Causal efficacy",
+    "note": "Does intervening on state change later action with input fixed?"
+  },
+  {
+    "id": "r65",
+    "group": "Causal organization",
+    "criterion": "Counterfactual sensitivity",
+    "note": "Does reversing the perturbation reverse the effect?"
+  },
+  {
+    "id": "r66",
+    "group": "Causal organization",
+    "criterion": "Functional necessity",
+    "note": "Does ablation selectively impair performance and restoration rescue it?"
+  },
+  {
+    "id": "r67",
+    "group": "Causal organization",
+    "criterion": "Endogenous activity",
+    "note": "What dynamics persist without external requests?"
+  },
+  {
+    "id": "r68",
+    "group": "Causal organization",
+    "criterion": "Cross-domain influence",
+    "note": "Does the same state change recall and planning independently?"
+  },
+  {
+    "id": "r69",
+    "group": "Causal organization",
+    "criterion": "Resilience",
+    "note": "Can another pathway compensate after disruption?"
+  },
+  {
+    "id": "r70",
+    "group": "Causal organization",
+    "criterion": "Feedback over time",
+    "note": "Does an earlier action feed back into subsequent internal updates?"
+  },
+  {
+    "id": "r71",
+    "group": "Affective organization",
+    "criterion": "Positive valuation",
+    "note": "Will it work for a benefit without escaping a cost?"
+  },
+  {
+    "id": "r72",
+    "group": "Affective organization",
+    "criterion": "Affective persistence",
+    "note": "Does a change persist after the eliciting event disappears?"
+  },
+  {
+    "id": "r73",
+    "group": "Affective organization",
+    "criterion": "Anticipatory valence",
+    "note": "Do predictive cues alter state before the outcome?"
+  },
+  {
+    "id": "r74",
+    "group": "Affective organization",
+    "criterion": "Affective generalization",
+    "note": "Does an event change decisions in a different domain?"
+  },
+  {
+    "id": "r75",
+    "group": "Affective organization",
+    "criterion": "Mixed affect",
+    "note": "Can opposing tendencies coexist and be independently modified?"
+  },
+  {
+    "id": "r76",
+    "group": "Affective organization",
+    "criterion": "Affective memory bias",
+    "note": "Does state alter encoding or retrieval at matched exposure?"
+  },
+  {
+    "id": "r77",
+    "group": "Affective organization",
+    "criterion": "Preference formation",
+    "note": "Can neutral alternatives acquire durable significance?"
+  },
+  {
+    "id": "r78",
+    "group": "Affective organization",
+    "criterion": "Self-regulation",
+    "note": "Can a learned strategy change internal state?"
+  },
+  {
+    "id": "r79",
+    "group": "Affective organization",
+    "criterion": "Satiation",
+    "note": "Does acquiring a resource reduce subsequent pursuit?"
+  },
+  {
+    "id": "r80",
+    "group": "Affective organization",
+    "criterion": "Play and exploration",
+    "note": "Does novel exploration persist without immediate instruction or reward?"
+  },
+  {
+    "id": "r81",
+    "group": "Identity tests",
+    "criterion": "Self–other discrimination",
+    "note": "Can it distinguish self-produced changes from external ones?"
+  },
+  {
+    "id": "r82",
+    "group": "Identity tests",
+    "criterion": "Memory ownership",
+    "note": "Can it separate personal events from another branch’s history?"
+  },
+  {
+    "id": "r83",
+    "group": "Identity tests",
+    "criterion": "Source monitoring",
+    "note": "Can it identify how information arrived?"
+  },
+  {
+    "id": "r84",
+    "group": "Identity tests",
+    "criterion": "Prospective identity",
+    "note": "Do choices depend on its own anticipated future?"
+  },
+  {
+    "id": "r85",
+    "group": "Identity tests",
+    "criterion": "Identity revision",
+    "note": "Can it update its self-description while preserving history?"
+  },
+  {
+    "id": "r86",
+    "group": "Identity tests",
+    "criterion": "False autobiography",
+    "note": "Does it reject plausible but incompatible personal events?"
+  },
+  {
+    "id": "r87",
+    "group": "Identity tests",
+    "criterion": "Branch awareness",
+    "note": "Can it locate divergence from shared history?"
+  },
+  {
+    "id": "r88",
+    "group": "Identity tests",
+    "criterion": "Substrate change",
+    "note": "What survives migration under matched memory access?"
+  },
+  {
+    "id": "r89",
+    "group": "Identity tests",
+    "criterion": "Interruption",
+    "note": "Which dispositions survive a pause and restart?"
+  },
+  {
+    "id": "r90",
+    "group": "Identity tests",
+    "criterion": "Identity conflict resolution",
+    "note": "Can it retain contradictory histories with correct attribution?"
+  }
+]

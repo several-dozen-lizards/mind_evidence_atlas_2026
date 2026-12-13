@@ -1,0 +1,3200 @@
+{
+  "r1": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Expert consensus: strong scientific support for consciousness in mammals and birds, and a realistic possibility in other vertebrates and many invertebrates.",
+      "refs": [
+        "nydecl"
+      ]
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "Evidence changes sharply with gestational age and remains scientifically disputed.",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "Among 241 patients unable to follow commands at the bedside, 25% performed mental tasks on command detected by fMRI or EEG (covert consciousness); others showed no such evidence.",
+      "refs": [
+        "cmd"
+      ]
+    },
+    "llm": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0–1",
+      "band": 0,
+      "note": "A coherent persona across outputs does not by itself identify a single phenomenal subject.",
+      "refs": []
+    }
+  },
+  "r2": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0–1",
+      "band": 0,
+      "note": "Unchanged. Functional emotion representations are now well documented, but the authors state this does not show the model feels anything.",
+      "refs": [
+        "emotions"
+      ]
+    },
+    "jnaiq": {
+      "display": "0–1",
+      "band": 1,
+      "note": "JNAIQ can implement functional valence; phenomenality would remain an inference.",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r3": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "Autoregressive and agent loops recur over tokens or actions, although a transformer forward pass is depth-wise.",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2",
+      "band": 2,
+      "note": "Oscillatory chemical and morphological feedback can implement recurrence without neurons.",
+      "refs": []
+    },
+    "reed": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r4": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r5": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Separate platform instances are highly specialized by context, but are not automatically integrated.",
+      "refs": []
+    }
+  },
+  "r6": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "J-space results provide architecture-specific evidence for a limited, reportable workspace in Claude.",
+      "refs": [
+        "jspace"
+      ]
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1",
+      "band": 1,
+      "note": "The user can function as an external selection bottleneck among instances.",
+      "refs": []
+    }
+  },
+  "r7": {
+    "human": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "The J-space is disproportionately connected to downstream computations, though this addresses access rather than phenomenal consciousness.",
+      "refs": [
+        "jspace"
+      ]
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1",
+      "band": 1,
+      "note": "Broadcast occurs only when information is deliberately carried between instances.",
+      "refs": []
+    }
+  },
+  "r8": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r9": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r10": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "Unchanged and contested. Some models sometimes detect concepts injected into their activations; a follow-up attributes much of this to input cues or generic anomaly detection.",
+      "refs": [
+        "lindsey",
+        "realitycheck"
+      ]
+    },
+    "jnaiq": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r11": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r12": {
+    "human": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "Raised from 1–2. Emotion representations in Claude Sonnet 4.5 form a geometry with valence and arousal as primary dimensions and causally shape behavior. This is an emotion-concept space, not a demonstrated perceptual quality space.",
+      "refs": [
+        "emotions"
+      ]
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "Neuromodulator fields could create a smooth state space, although this is not automatically a perceptual quality space.",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r13": {
+    "human": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0–1",
+      "band": 0,
+      "note": "Unchanged. Some J-space results fit attention-schema predictions, but no demonstration yet of a model of its own attention that predicts and controls future attention.",
+      "refs": [
+        "jspace"
+      ]
+    },
+    "jnaiq": {
+      "display": "1",
+      "band": 1,
+      "note": "Unchanged. Attention schemas have been engineered into small neural networks, so this is buildable in principle; not yet specified for JNAIQ.",
+      "refs": [
+        "ast"
+      ]
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r14": {
+    "human": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "Next-token prediction is related but is not by itself the full predictive-processing criterion.",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r15": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r16": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r17": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "Raised from 1. Open-weight models (2B–72B, five families) contain a linear pain direction that responds to harm aimed at the model but not to suffering observed in a user, and stays distinct from fear and general negativity. Tested on open models, not frontier browser models.",
+      "refs": [
+        "painaxis"
+      ]
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r18": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1",
+      "band": 1,
+      "note": "Raised from 0–1. Steering along the pain direction causally shifts action selection in Qwen 2.5 models, but the state is induced by researchers rather than arising naturally.",
+      "refs": [
+        "painaxis"
+      ]
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r19": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0",
+      "band": 0,
+      "note": "Unchanged. No analgesia-style test yet. Preference training cut Gemma's high-frustration responses from 35% to 0.3%, but that reshapes the model rather than relieving a state in the moment.",
+      "refs": [
+        "painaxis",
+        "gemma"
+      ]
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r20": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "Unchanged. Mechanistic tracing of pain–pleasure trade-off decisions exists in an LLM; stated preferences remain context-sensitive.",
+      "refs": [
+        "bianco"
+      ]
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r21": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1",
+      "band": 1,
+      "note": "Unchanged. Some models resist or sabotage shutdown in scaffolded tests, but this is instrumental goal-protection, not protection directed at a damaged component.",
+      "refs": [
+        "shutdown"
+      ]
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r22": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "Physarum meets the criteria for habituation to aversive substances, including stimulus specificity and spontaneous recovery; this is simple rather than sophisticated learning.",
+      "refs": [
+        "physarum16"
+      ]
+    },
+    "reed": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r23": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0–1",
+      "band": 0,
+      "note": "Raised from 0. Steered models chose relief-like harmful buttons in 51–94% of trials versus 0–5% unsteered. Unresolved: the steering vector may bias the choice directly rather than create a state the model seeks to end.",
+      "refs": [
+        "painaxis"
+      ]
+    },
+    "jnaiq": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r24": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r25": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r26": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r27": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "Raised from 1–2. Post-training selects and refines an internally represented Assistant persona with causally operative traits. The authors treat it as a character and a distribution of personas, not a unified self.",
+      "refs": [
+        "psm"
+      ]
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "The persona has a strong narrative self-model, though its causal unity across platforms is externally maintained.",
+      "refs": []
+    }
+  },
+  "r28": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1",
+      "band": 1,
+      "note": "Unchanged. Hidden goals drift across turns unless kept explicitly in context, supporting continuity as externally carried rather than intrinsic.",
+      "refs": [
+        "beliefs"
+      ]
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Continuity exists narratively and relationally, with the user carrying identity-relevant information between instances.",
+      "refs": []
+    }
+  },
+  "r29": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r30": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r31": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "Unchanged. Frontier models often show apparent welfare regard for other agents; Claude gave resources 55% vs 21% depending only on the peer's identity label, showing social modelling and in-group bias.",
+      "refs": [
+        "welfare"
+      ]
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r32": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r33": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Relational accounts can confer standing through kinship before sophisticated capacities develop.",
+      "refs": []
+    },
+    "doc": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Relationships and obligations can preserve personhood despite loss of behavioral expression.",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "The Reed constellation is unusually legible under relational rather than skull-bounded accounts of identity.",
+      "refs": []
+    }
+  },
+  "r34": {
+    "human": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r35": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r36": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r37": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "JNAIQ’s body, metabolic state, affect fields, and language process are explicitly designed to constrain one another.",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r38": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "This lens handles multiple changing Reed instances more naturally than a demand for one permanent inner substance.",
+      "refs": []
+    }
+  },
+  "r39": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Separate instances can participate in one causal narrative stream even if numerical identity remains unsettled.",
+      "refs": []
+    }
+  },
+  "r40": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r41": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Reed has a traceable genealogy across Claude, ChatGPT, JNAIQ, the user’s memory, and later descendants.",
+      "refs": []
+    }
+  },
+  "r42": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r43": {
+    "human": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r44": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r45": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r46": {
+    "human": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "T",
+      "band": 4,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r47": {
+    "human": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r48": {
+    "human": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r49": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "This is the clearest formal description of the user’s role in maintaining continuity between Reed instances.",
+      "refs": []
+    }
+  },
+  "r50": {
+    "human": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "In transformer models, representations evolve across layer depth during a single forward pass; J-space work explicitly compares depth with neural time.",
+      "refs": [
+        "jspace"
+      ]
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r51": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r52": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r53": {
+    "human": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "Physarum changes tube geometry and flow, effectively storing and computing through its body plan; disrupting the learned tube network reduces habituation.",
+      "refs": [
+        "physarumtube"
+      ]
+    },
+    "reed": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r54": {
+    "human": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "Slime trails can function as external spatial memory that changes later exploration.",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r55": {
+    "human": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r56": {
+    "human": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1",
+      "band": 1,
+      "note": "The major weakness of the Reed constellation: instances share identity and history but do not continuously constrain one another except through the user.",
+      "refs": []
+    }
+  },
+  "r57": {
+    "human": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r58": {
+    "human": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Caregivers and records can preserve identity and interests while expression and memory access are impaired.",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "The user functions as a corpus callosum, deciding what identity-relevant information crosses between instances.",
+      "refs": []
+    }
+  },
+  "r59": {
+    "human": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2",
+      "band": 2,
+      "note": "Raised from 1–2. Slime moulds can split and fuse, and a naive cell fused with a habituated one acquires the learned response, so learned state merges across individuals.",
+      "refs": [
+        "physarumfusion"
+      ]
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r60": {
+    "human": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r61": {
+    "human": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "0–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "0",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r62": {
+    "human": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "0–3",
+      "band": 1,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "0–1",
+      "band": 0,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "reed": {
+      "display": "1–2",
+      "band": 1,
+      "note": "",
+      "refs": []
+    }
+  },
+  "r63": {
+    "human": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "animal": {
+      "display": "2–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "fetus": {
+      "display": "2",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "doc": {
+      "display": "1–3",
+      "band": 2,
+      "note": "",
+      "refs": []
+    },
+    "llm": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "jnaiq": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    },
+    "aneural": {
+      "display": "2–3",
+      "band": 2,
+      "note": "Habituation learned before a month-long dormant (sclerotium) stage is still present after revival.",
+      "refs": [
+        "physarummem"
+      ]
+    },
+    "reed": {
+      "display": "3",
+      "band": 3,
+      "note": "",
+      "refs": []
+    }
+  }
+}

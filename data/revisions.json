@@ -1,0 +1,144 @@
+{
+  "doc.r1": [
+    {
+      "score": "?",
+      "confidence": "U",
+      "refs": [
+        "cmd"
+      ],
+      "support": "60 of 241 without bedside command following responded on task imaging. Among bedside responders only 43 of 112 registered on imaging.",
+      "against": "A negative scan cannot settle individual experience. The pooled conditions differ.",
+      "up": "Repeat with alternate modalities, positive controls and state tracking.",
+      "down": "Separate clinical subgroups and test for task confounds.",
+      "detect": "Limited",
+      "date": "2026-12-13",
+      "reviewer": "Atlas editorial pass",
+      "replicated": false,
+      "method": "Bedside command following as reference for task performance only. EEG or fMRI under task instruction. Fluctuating arousal and task demands can hide responses.",
+      "reason": "Separate the measured task from the broader inference.",
+      "version": "doc · population in linked study",
+      "positive": 112,
+      "hit": 43
+    }
+  ],
+  "pigeon.r10": [
+    {
+      "score": "?",
+      "confidence": "C",
+      "refs": [
+        "bird"
+      ],
+      "support": "Birds used the uncertainty option most on difficult trials.",
+      "against": "Other features diverged from the primate pattern. Stimulus difficulty could cue opting out.",
+      "up": "Transfer to unfamiliar problems with matched stimuli.",
+      "down": "Successful prediction by cue histories alone.",
+      "detect": "Indirect",
+      "date": "2026-12-13",
+      "reviewer": "Atlas editorial pass",
+      "replicated": false,
+      "method": "Uncertainty-option use by discrimination difficulty. Difficulty can also be learned directly.",
+      "reason": "Separate the measured task from the broader inference.",
+      "version": "pigeon · population in linked study"
+    }
+  ],
+  "bumble.r20": [
+    {
+      "score": "2",
+      "confidence": "B",
+      "refs": [
+        "honey"
+      ],
+      "support": "Bumblebees traded off feeder heat against relative sucrose reward.",
+      "against": "A learned cue policy could produce the pattern without felt pain.",
+      "up": "Transfer across contexts and independent replications.",
+      "down": "Loss of flexibility after matching learned cues.",
+      "detect": "Task",
+      "date": "2026-12-13",
+      "reviewer": "Atlas editorial pass",
+      "replicated": false,
+      "method": "Feeder choice under varied reward and temperature. Relative preferences are accessible. Felt intensity is not measured.",
+      "reason": "Separate the measured task from the broader inference.",
+      "version": "bumble · population in linked study"
+    }
+  ],
+  "octopus.r23": [
+    {
+      "score": "1",
+      "confidence": "C",
+      "refs": [
+        "ceph"
+      ],
+      "support": "Octopuses conditioned by injury preferred a place paired with local analgesia.",
+      "against": "Place preference is narrower than discovering a novel means of relief.",
+      "up": "Independent evidence of transfer to a new choice format.",
+      "down": "An equal preference independent of prior adverse state.",
+      "detect": "Indirect",
+      "date": "2026-12-13",
+      "reviewer": "Atlas editorial pass",
+      "replicated": false,
+      "method": "Conditioned place preference following analgesia. Association with context is observable. Spontaneous discovery of relief was not tested.",
+      "reason": "Separate the measured task from the broader inference.",
+      "version": "octopus · population in linked study"
+    }
+  ],
+  "amnesia.r62": [
+    {
+      "score": "2",
+      "confidence": "B",
+      "refs": [
+        "trace"
+      ],
+      "support": "Mirror-tracing skill was acquired and retained in global amnesia.",
+      "against": "This task samples procedural memory only.",
+      "up": "Convergence across sensorimotor tasks.",
+      "down": "An explanation based solely on immediate feedback.",
+      "detect": "Task",
+      "date": "2026-12-13",
+      "reviewer": "Atlas editorial pass",
+      "replicated": false,
+      "method": "Mirror-tracing performance across sessions. Task performance can reveal retention missed by autobiographical questioning.",
+      "reason": "Separate the measured task from the broader inference.",
+      "version": "amnesia · population in linked study"
+    }
+  ],
+  "slime.r59": [
+    {
+      "score": "1",
+      "confidence": "C",
+      "refs": [
+        "physarumfusion"
+      ],
+      "support": "Fusion allowed transfer of habituation observable after separation.",
+      "against": "Transfer between partners leaves common ancestry and identity unresolved.",
+      "up": "Track two divergent histories through splitting and reunion.",
+      "down": "Transfer fully accounted for by short-lived carryover.",
+      "detect": "Indirect",
+      "date": "2026-12-13",
+      "reviewer": "Atlas editorial pass",
+      "replicated": false,
+      "method": "Compare bridge crossing after fusion and separation against previously unexposed partners. The task detects changed behavior, leaving identity open.",
+      "reason": "Separate the measured task from the broader inference.",
+      "version": "slime · population in linked study"
+    }
+  ],
+  "aneural.r59": [
+    {
+      "score": "1",
+      "confidence": "C",
+      "refs": [
+        "physarumfusion"
+      ],
+      "support": "A Physarum experiment supports acquired state transfer after fusion.",
+      "against": "The original category spans organisms beyond the tested species.",
+      "up": "Replicate across separately tracked lineages.",
+      "down": "Show transfer confined to transient material exchange.",
+      "detect": "Indirect",
+      "date": "2026-12-13",
+      "reviewer": "Atlas editorial pass",
+      "replicated": false,
+      "method": "Fusion and separation in Physarum. Only one organism and learned response are sampled.",
+      "reason": "Separate the measured task from the broader inference.",
+      "version": "aneural · population in linked study"
+    }
+  ]
+}

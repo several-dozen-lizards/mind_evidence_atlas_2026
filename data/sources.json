@@ -1,0 +1,222 @@
+{
+  "painaxis": {
+    "label": "Tagliabue, Dung & Berg (2026). The Pain Axis: LLMs Represent Self-Directed Harm and Act to Relieve It",
+    "url": "https://arxiv.org/abs/2609.16247",
+    "tag": "M/B"
+  },
+  "gemma": {
+    "label": "Soligo, Mikulik & Saunders (2026). Gemma Needs Help: Investigating and Mitigating Emotional Instability in LLMs",
+    "url": "https://arxiv.org/abs/2603.10011",
+    "tag": "B"
+  },
+  "bianco": {
+    "label": "Bianco & Shiller (2026). Beyond Behavioural Trade-Offs: Mechanistic Tracing of Pain-Pleasure Decisions in an LLM",
+    "url": "https://arxiv.org/abs/2602.19159",
+    "tag": "M"
+  },
+  "emotions": {
+    "label": "Anthropic Interpretability (2026). Emotion Concepts and their Function in a Large Language Model",
+    "url": "https://transformer-circuits.pub/2026/emotions/",
+    "tag": "M"
+  },
+  "psm": {
+    "label": "Marks, Lindsey & Olah (2026). The Persona Selection Model",
+    "url": "https://alignment.anthropic.com/2026/psm/",
+    "tag": "M/B"
+  },
+  "lindsey": {
+    "label": "Lindsey (2026). Emergent Introspective Awareness in Large Language Models",
+    "url": "https://arxiv.org/abs/2601.01828",
+    "tag": "M"
+  },
+  "realitycheck": {
+    "label": "Singh, Linzen & Ravfogel (2026). Can LLMs Introspect? A Reality Check",
+    "url": "https://arxiv.org/abs/2605.26242",
+    "tag": "B"
+  },
+  "welfare": {
+    "label": "Anthropic Fellows (2026). Welfare Regard in Multi-Agent Systems",
+    "url": "https://alignment.anthropic.com/2026/welfare-regard/",
+    "tag": "B"
+  },
+  "beliefs": {
+    "label": "Luo et al. (2026). Probing the Lack of Stable Internal Beliefs in LLMs",
+    "url": "https://arxiv.org/abs/2603.25187",
+    "tag": "B"
+  },
+  "shutdown": {
+    "label": "Shutdown Resistance in Large Language Models (2025)",
+    "url": "https://arxiv.org/abs/2509.14260",
+    "tag": "B"
+  },
+  "jspace": {
+    "label": "Verbalizable Representations Form a Global Workspace in Language Models (2026)",
+    "url": "https://arxiv.org/abs/2607.15495",
+    "tag": "M"
+  },
+  "cmd": {
+    "label": "Bodien et al. (2024). Cognitive Motor Dissociation in Disorders of Consciousness. NEJM",
+    "url": "https://doi.org/10.1056/NEJMoa2400645",
+    "tag": "M/B"
+  },
+  "nydecl": {
+    "label": "The New York Declaration on Animal Consciousness (2024)",
+    "url": "https://sites.google.com/nyu.edu/nydeclaration/declaration",
+    "tag": "Review"
+  },
+  "physarum16": {
+    "label": "Boisseau, Vogel & Dussutour (2016). Habituation in non-neural organisms: evidence from slime moulds",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27122563/",
+    "tag": "B"
+  },
+  "physarumfusion": {
+    "label": "Vogel & Dussutour (2016). Direct transfer of learned behaviour via cell fusion in non-neural organisms",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5204175/",
+    "tag": "B"
+  },
+  "physarummem": {
+    "label": "Boussard et al. (2019). Memory inception and preservation in slime moulds",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6553583/",
+    "tag": "B"
+  },
+  "physarumtube": {
+    "label": "Yoneoka & Takamatsu (2023). Learning process and morphology of the transport tube network in Physarum",
+    "url": "https://doi.org/10.3389/fcell.2023.1249165",
+    "tag": "M/B"
+  },
+  "ast": {
+    "label": "Farrell, Ziman & Graziano. Testing Components of the Attention Schema Theory in Artificial Neural Networks",
+    "url": "https://arxiv.org/abs/2411.00983",
+    "tag": "E"
+  },
+  "butlin": {
+    "label": "Butlin et al. (2023). Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+    "url": "https://arxiv.org/abs/2308.08708",
+    "tag": "Review"
+  },
+  "generative": {
+    "label": "Park et al. (2023). Generative Agents: Interactive Simulacra of Human Behavior",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "tag": "E"
+  },
+  "memgpt": {
+    "label": "Packer et al. (2023). MemGPT: Towards LLMs as Operating Systems",
+    "url": "https://arxiv.org/abs/2310.08560",
+    "tag": "E"
+  },
+  "voyager": {
+    "label": "Wang et al. (2023). Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "url": "https://arxiv.org/abs/2305.16291",
+    "tag": "E/B"
+  },
+  "rt2": {
+    "label": "Brohan et al. (2023). RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "url": "https://arxiv.org/abs/2307.15818",
+    "tag": "E/B"
+  },
+  "othello": {
+    "label": "Li et al. (2023). Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
+    "url": "https://arxiv.org/abs/2210.13382",
+    "tag": "M"
+  },
+  "spacetime": {
+    "label": "Gurnee & Tegmark (2024). Language Models Represent Space and Time",
+    "url": "https://arxiv.org/abs/2310.02207",
+    "tag": "M"
+  },
+  "emotioncircuits": {
+    "label": "Wang et al. (2025). Emotion circuits in language models",
+    "url": "https://arxiv.org/abs/2510.11328",
+    "tag": "M"
+  },
+  "personavectors": {
+    "label": "Chen et al. (2025). Persona Vectors: Monitoring and Controlling Character Traits in Language Models",
+    "url": "https://arxiv.org/abs/2507.21509",
+    "tag": "M"
+  },
+  "assistantaxis": {
+    "label": "Lu et al. (2026). The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+    "url": "https://arxiv.org/abs/2601.10387",
+    "tag": "M/B"
+  },
+  "agentic": {
+    "label": "Anthropic (2025). Agentic Misalignment: How LLMs Could Be Insider Threats",
+    "url": "https://www.anthropic.com/research/agentic-misalignment",
+    "tag": "B"
+  },
+  "bigtom": {
+    "label": "Gandhi et al. (2023). Understanding Social Reasoning in Language Models with Language Models (BigToM)",
+    "url": "https://arxiv.org/abs/2306.15448",
+    "tag": "B"
+  },
+  "autogen": {
+    "label": "Wu et al. (2023). AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+    "url": "https://arxiv.org/abs/2308.08155",
+    "tag": "E"
+  },
+  "camel": {
+    "label": "Li et al. (2023). CAMEL: Communicative Agents for Mind Exploration of Large Scale Language Model Society",
+    "url": "https://arxiv.org/abs/2303.17760",
+    "tag": "E"
+  },
+  "memcollab": {
+    "label": "Chang et al. (2026). MemCollab: Cross-Agent Memory Collaboration via Contrastive Trajectory Distillation",
+    "url": "https://arxiv.org/abs/2603.23234",
+    "tag": "E"
+  },
+  "akan": {
+    "label": "Stanford Encyclopedia of Philosophy. Akan Philosophy of the Person",
+    "url": "https://plato.stanford.edu/entries/akan-person/",
+    "tag": "N"
+  },
+  "chinesemind": {
+    "label": "Stanford Encyclopedia of Philosophy. Mind (Heart-Mind) in Chinese Philosophy",
+    "url": "https://plato.stanford.edu/entries/chinese-mind/",
+    "tag": "N"
+  },
+  "chineseethics": {
+    "label": "Stanford Encyclopedia of Philosophy. Chinese Ethics",
+    "url": "https://plato.stanford.edu/entries/ethics-chinese/",
+    "tag": "N"
+  },
+  "buddhistmind": {
+    "label": "Stanford Encyclopedia of Philosophy. Mind in Indian Buddhist Philosophy",
+    "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/",
+    "tag": "N"
+  },
+  "whakapapa": {
+    "label": "Oranga Tamariki Practice Centre. Whakapapa research",
+    "url": "https://practice.orangatamariki.govt.nz/core-practice/working-with-maori/how-to-work-effectively-with-maori/whakapapa-research",
+    "tag": "N"
+  },
+  "jaina": {
+    "label": "Stanford Encyclopedia of Philosophy. Jaina Philosophy",
+    "url": "https://plato.stanford.edu/entries/jaina-philosophy/",
+    "tag": "N"
+  },
+  "taklif": {
+    "label": "The Convention on the Rights of Persons with Disabilities and the Islamic Tradition: legal capacity in focus (2019)",
+    "url": "https://doi.org/10.1080/23312521.2019.1613943",
+    "tag": "N"
+  },
+  "bird": {
+    "label": "Uncertainty in pigeons",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14620372/",
+    "tag": "B"
+  },
+  "honey": {
+    "label": "Motivational trade-offs and modulation of nociception in bumblebees",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35881793/",
+    "tag": "B"
+  },
+  "ceph": {
+    "label": "Crook · Affective pain experience in octopus",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33733076/",
+    "tag": "B"
+  },
+  "trace": {
+    "label": "Gabrieli et al. · Mirror tracing and global amnesia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8136066/",
+    "tag": "B"
+  }
+}
