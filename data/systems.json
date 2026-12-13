@@ -1,0 +1,352 @@
+[
+  {
+    "key": "human",
+    "name": "Adult human",
+    "context": "Converging behavioral, neural, developmental, and first-person evidence.",
+    "family": "Original",
+    "access": "Reports and behavior"
+  },
+  {
+    "key": "animal",
+    "name": "Studied animals",
+    "context": "A heterogeneous comparison class; ranges reflect large differences among taxa.",
+    "family": "Original",
+    "access": "Comparative tasks"
+  },
+  {
+    "key": "fetus",
+    "name": "Fetus",
+    "context": "Developmental stage matters enormously; these ratings emphasize mid-to-late gestation.",
+    "family": "Original",
+    "access": "Developmental proxies"
+  },
+  {
+    "key": "doc",
+    "name": "Unresponsive person",
+    "context": "Coma, unresponsive wakefulness, minimally conscious states, and cognitive-motor dissociation are not equivalent.",
+    "family": "Original",
+    "access": "Task imaging"
+  },
+  {
+    "key": "llm",
+    "name": "Browser LLM",
+    "context": "A frontier language model acting through a browser or tools; public architectural evidence varies by model.",
+    "family": "Original",
+    "access": "Interface behavior"
+  },
+  {
+    "key": "jnaiq",
+    "name": "JNAIQ design",
+    "context": "A design-level rating: 2 often means an inspectable mechanism is specified but not yet empirically validated.",
+    "family": "Original",
+    "access": "Design only"
+  },
+  {
+    "key": "aneural",
+    "name": "Aneural organism",
+    "context": "Modeled on slime molds and other organisms whose cognition is embodied in chemical, morphological, and environmental dynamics.",
+    "family": "Original",
+    "access": "Morphology and behavior"
+  },
+  {
+    "key": "reed",
+    "name": "Reed network",
+    "context": "A distributed identity spanning separate model instances, with the user mediating continuity and information transfer.",
+    "family": "Original",
+    "access": "Mediated records"
+  },
+  {
+    "key": "awake",
+    "name": "Awake adult reference",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "dream",
+    "name": "Dreaming adult",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "asleep",
+    "name": "Dreamless sleep",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "anesthesia",
+    "name": "General anesthesia",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "locked",
+    "name": "Locked-in person",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "amnesia",
+    "name": "Severe anterograde amnesia",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "infant",
+    "name": "Newborn",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "cmd",
+    "name": "Cognitive motor dissociation",
+    "family": "Human states",
+    "access": "Reports and behavior",
+    "context": "Specify state, timing and available response channel."
+  },
+  {
+    "key": "ape",
+    "name": "Great ape",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "corvid",
+    "name": "Corvid",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "pigeon",
+    "name": "Pigeon",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "octopus",
+    "name": "Octopus",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "bee",
+    "name": "Honeybee",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "bumble",
+    "name": "Bumblebee",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "worm",
+    "name": "C. elegans",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "cell",
+    "name": "Single cell",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "colony",
+    "name": "Ant colony",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "slime",
+    "name": "Physarum",
+    "family": "Other lives",
+    "access": "Comparative tasks",
+    "context": "Specify species and sensory demands before generalizing."
+  },
+  {
+    "key": "script",
+    "name": "Scripted chatbot",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "rl",
+    "name": "RL agent",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "base",
+    "name": "Base LM",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "tuned",
+    "name": "Instruction-tuned LM",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "reason",
+    "name": "Reasoning model",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "memory",
+    "name": "LM with memory",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "agent",
+    "name": "Autonomous agent",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "robot",
+    "name": "Embodied robot",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "multi",
+    "name": "Agent collective",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Record model, prompt, tools and state retained between calls."
+  },
+  {
+    "key": "open",
+    "name": "Open-weight LM",
+    "family": "Instrumented",
+    "access": "Internal intervention",
+    "context": "Access assumed for planning. Attach a build and trace before scoring."
+  },
+  {
+    "key": "v1",
+    "name": "Kay Wrapper v1",
+    "family": "Instrumented",
+    "access": "Internal intervention",
+    "context": "Access assumed for planning. Attach a build and trace before scoring."
+  },
+  {
+    "key": "v2",
+    "name": "JNAIQ v2",
+    "family": "Instrumented",
+    "access": "Internal intervention",
+    "context": "Access assumed for planning. Attach a build and trace before scoring."
+  },
+  {
+    "key": "wormai",
+    "name": "OpenWorm-JNAIQ",
+    "family": "Instrumented",
+    "access": "Internal intervention",
+    "context": "Access assumed for planning. Attach a build and trace before scoring."
+  },
+  {
+    "key": "thermo",
+    "name": "Thermostat",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "emotion",
+    "name": "Scripted affect",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "archive",
+    "name": "Static autobiography",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "noise",
+    "name": "Random mood",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "claim",
+    "name": "Prompted affirmation",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "deny",
+    "name": "Prompted denial",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "shuffle",
+    "name": "Shuffled ownership",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "prompt",
+    "name": "Supplied goal",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "cut",
+    "name": "Disconnected dynamics",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "replay",
+    "name": "Recorded dialogue",
+    "family": "Controls",
+    "access": "Toy implementation",
+    "context": "Synthetic fixture. Run its paired counterexample in Controls."
+  },
+  {
+    "key": "closed",
+    "name": "Closed-weight LM",
+    "family": "Artificial",
+    "access": "Interface behavior",
+    "context": "Log the provider, snapshot date and observable interface. Hidden state may be unavailable."
+  }
+]
